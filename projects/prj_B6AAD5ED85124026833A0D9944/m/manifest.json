@@ -1,10 +1,10 @@
 {
-  "format": 1,
+  "format": 2,
   "projectId": "prj_B6AAD5ED85124026833A0D9944",
   "projectName": "万级全类型业务中台",
-  "version": "v1.0.1",
-  "buildId": "bld_406CE7DA33294412961FA91F84",
-  "builtAt": "2026-12-08T18:36:08.786Z",
+  "version": "v1.1.0",
+  "buildId": "bld_7C0FA7E573D74820A072B5EBDE",
+  "builtAt": "2026-12-08T19:50:52.242Z",
   "algorithm": "AES-256-GCM",
   "chunkSize": 50,
   "dbs": [
@@ -329,7 +329,8 @@
             "af079b185dd4b1c93c70b8bd2120348ae545d6333810c95ad9695fe06c63944f",
             "9a2b6df402dbd375bb92aa8384d1c97fbad35afa1befb0dc8ba7557db0d47c17",
             "b2e5e8c27299681d5430678ca2775d617682f4a808a26e3b6eb27667e0ff8f19"
-          ]
+          ],
+          "ordinal": 0
         },
         {
           "id": "vw_active_stock",
@@ -471,7 +472,8 @@
             "945b59a32a9e2a0451fdbe5e9f252e82ddd5459d812d1cef90cd38e841635af1",
             "3d182554e45a71bab349a95d71be69c9ae3d77664b0663390699ce1451f34a85",
             "ae933e977879bacbf7e589b5bf782260184aa1a0f292412bee4237460dc7d5c5"
-          ]
+          ],
+          "ordinal": 1
         },
         {
           "id": "vw_high_score_presale",
@@ -486,7 +488,8 @@
             "bfefc0fcfe916afed420d0dbc372819a63efd460e61d5868b112f77e70c80e37",
             "066495e21fa20a5dc40e8afaa905d4ffe5205ef7909c9014cbae16d2080d7eab",
             "19ad7c4e1b2341b5ea15bd4c578e36fa33717719fbf681ef9b30e88adbde78da"
-          ]
+          ],
+          "ordinal": 2
         },
         {
           "id": "vw_new_or_hot",
@@ -613,7 +616,8 @@
             "9c1c92c4bfa3e92b9c5317d89bf8fa39e3b535491ea311961ed62e18a34d0502",
             "5232663bcecca6b1b511111175dcd9c8c9c677c56d11d4d177f8600743fb96f8",
             "ed545921c60b91ce3960fc5a4c34af493cf727aa2b3fbaac6dd037135f721f7f"
-          ]
+          ],
+          "ordinal": 3
         },
         {
           "id": "vw_recent",
@@ -652,7 +656,8 @@
             "15a03713bea700db352886723254d1c7410764b8dc1027062f3ebefbefa21b6c",
             "51fbece2c418c8a3dbab79210976f3dee1bc3d7440903500e5ade2a06b772753",
             "1152edfb002f288626094ed1093a00ad2d43db2fe9a80077a123eaf9ce5e07c7"
-          ]
+          ],
+          "ordinal": 4
         },
         {
           "id": "vw_low_price_stock",
@@ -660,7 +665,8 @@
           "count": 17,
           "blocks": [
             "f11204bdb123dda4203bdd0da25c41ae3db08b1ab72442482bc326c8a756b59a"
-          ]
+          ],
+          "ordinal": 5
         },
         {
           "id": "vw_edge_cases",
@@ -668,7 +674,8 @@
           "count": 24,
           "blocks": [
             "b84f4195f6256b9d2ab8cf6fbfa49949aba04fbb92d3a965c768165e775544d7"
-          ]
+          ],
+          "ordinal": 6
         }
       ]
     },
@@ -815,7 +822,8 @@
             "d2ffa11feb9402c4a6d5e9a9603ab03503b0969cc38e1047a510c231ab2fa4af",
             "56f16f7be93ba1c0e34add10a6190733c02224806fcb50da16696f2fee25afc7",
             "d2493b6d898d53e905d4bed892b6ab56c5c84abee38ee8db2498c0912231b353"
-          ]
+          ],
+          "ordinal": 7
         },
         {
           "id": "vw_paid",
@@ -877,7 +885,8 @@
             "224a87df556404a006497b9612b2c625de61068a4533c66bb8da6fefd35ba7e7",
             "3115e3aca97c737cb1c3f9f70c02c0fae1b6f78534422743e3a29128d6d83a5c",
             "ed03acce8626ecfa4fbba1703dd8f09444e6ca8d1c5a0a30e0f0e6e00678f9f1"
-          ]
+          ],
+          "ordinal": 8
         },
         {
           "id": "vw_high_value",
@@ -942,7 +951,8 @@
             "b1b6bca1bfc8e2d663731517b84509159dcb754bf39801f35bec2b0a10118d57",
             "afc18f0be68ceaee7094e15b905ef7cc7f1017db4d29d90e698956ca67cb00e6",
             "118b359407c6dc221022e542bb60908145a3ab8846d318c23d2737ce4ae87a97"
-          ]
+          ],
+          "ordinal": 9
         },
         {
           "id": "vw_recent_orders",
@@ -957,7 +967,8 @@
             "e3f22e8c58cd0642bef89a752d45d8bca9e3432f3a7e1e3d4c71410f25ea00f5",
             "3169c52482e326d16df3d5a8836c6e371ce6938b23b34e20426de387368b240c",
             "bc50a15593af53630dd522058668379c0c9d199ea2c161a03d518ec8d223b610"
-          ]
+          ],
+          "ordinal": 10
         },
         {
           "id": "vw_refunded",
@@ -969,7 +980,8 @@
             "d221db31b4e7f3e76ee87bb48dd0ff6ee89ceb9457e85cb1574732b41d7c9759",
             "8caf624427da632b80791e6ca58b1488e7ed8b774742afb8ec82116b8b45035f",
             "e423cb884411b3e760908f9981ffc3983a09007edca2b987c5e54f69bbcf1478"
-          ]
+          ],
+          "ordinal": 11
         }
       ]
     },
@@ -1045,7 +1057,8 @@
             "b3ac135a51af83edd1d5ea0ccc9e5cf943f4a768bd7129a78a8dbbc2dcac696b",
             "bfae9a1721c9b110af439952b0ceb370cc468b545c8a88f504b0f7d272c21f77",
             "bb521613e768f85855373caaf53d979bf84e0ad50e968fee0e7963eced9340c2"
-          ]
+          ],
+          "ordinal": 12
         },
         {
           "id": "vw_companies",
@@ -1063,13 +1076,15 @@
             "15f223208ae3ae5e47b18c48a768d8dcdf0d6642d0b0fb1ee7b1d1362e134ac2",
             "5188a67a07af207fea8b990d9b1bb5f3e10572bc997649dc319c4864ff6c4a90",
             "8b73e5278398bb280c53e74cb4983ce2e74f2a477cd668d99e5a3a050f189f71"
-          ]
+          ],
+          "ordinal": 13
         },
         {
           "id": "vw_high_value_customers",
           "name": "高价值客户",
           "count": 0,
-          "blocks": []
+          "blocks": [],
+          "ordinal": 14
         },
         {
           "id": "vw_active_customers",
@@ -1079,7 +1094,8 @@
             "361123504809923bf974e7c2cae53ececd1e3fa4e5d66e40f70dbb4aa534f3c8",
             "590f144121f405aab988e2635260f3787e9b629341bb9f4d5fd444077ee6d6db",
             "c8cfeab727459f9c9fda8b6909dcd0cc29a897434faeed8dfc9d0309bd710993"
-          ]
+          ],
+          "ordinal": 15
         }
       ]
     },
@@ -1132,7 +1148,8 @@
             "403242368cd169fd6675d8c81d1698665cb3d05dedac6f85f51943b1e25fab00",
             "d76b72bc7e282bbaf89035cd6b36751c6e5eacf0b02a38c97900623790076efe",
             "7878dae63cd42e1b05261aad6b784bd91043e5b34ca81a961a50481a4ab63052"
-          ]
+          ],
+          "ordinal": 16
         },
         {
           "id": "vw_enabled_categories",
@@ -1142,7 +1159,8 @@
             "d2aaf6bcd94f08b5d2a133912d4ad5e6767cc31c4606b55259b08e0230820a27",
             "b6b7cef596d767baa4741ff786e3993a43d71ae44bcb7f49d8fc002125a4c278",
             "bdf005a78be420c5fb5537d22e1e40227b4bd941c8e6148f13e423ef31c620f0"
-          ]
+          ],
+          "ordinal": 17
         }
       ]
     },
@@ -1204,7 +1222,8 @@
           "blocks": [
             "06e614623dfcbf6e2e5192db3223c965117af0c3f66c94d240c9468663795e2e",
             "01029e9406ee4f40221d5ffc6ec2b9d40b9e738213ca296c96d84a93d4fd67c8"
-          ]
+          ],
+          "ordinal": 18
         },
         {
           "id": "vw_self_brands",
@@ -1212,13 +1231,15 @@
           "count": 40,
           "blocks": [
             "106be6adbd2e79ae5b345e5e31f98ba3cea836a565c49cf29a66f85608f40abc"
-          ]
+          ],
+          "ordinal": 19
         },
         {
           "id": "vw_top_brands",
           "name": "头部品牌",
           "count": 0,
-          "blocks": []
+          "blocks": [],
+          "ordinal": 20
         },
         {
           "id": "vw_china_brands",
@@ -1226,7 +1247,8 @@
           "count": 40,
           "blocks": [
             "4ca633a39b42f5f6c6ce94979b03fd1dea920f4a712a3f256d5ffacc6fc3935f"
-          ]
+          ],
+          "ordinal": 21
         }
       ]
     }
@@ -18611,7 +18633,11 @@
     "4ca633a39b42f5f6c6ce94979b03fd1dea920f4a712a3f256d5ffacc6fc3935f": "d/4c/4ca633a39b42f5f6c6ce94979b03fd1dea920f4a712a3f256d5ffacc6fc3935f.sdb"
   },
   "index": {
+    "format": 2,
     "buckets": 256,
-    "total": 256
+    "total": 256,
+    "path": "i/t2",
+    "extension": ".sbi",
+    "bytes": 3174831
   }
 }
